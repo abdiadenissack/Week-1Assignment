@@ -1,0 +1,1 @@
+Add your own photograph here and name the image abdi-aden-issack.jpg. The image path used in index.html is images/abdi-aden-issack.jpg.
